@@ -8,7 +8,7 @@
 
 ![Animated demo](assets/demo.gif)
 
-Interactive synthetic case-study: **300K+ healthcare profiles**, HIPAA-aware Adobe Experience Platform / Journey Optimizer readiness — before a single journey sends.
+Interactive synthetic case-study at an illustrative **300K+ healthcare-profile scale**, HIPAA-aware Adobe Experience Platform / Journey Optimizer readiness — before a single journey sends.
 
 **Live demo:** https://prathistgowda.github.io/sagility-healthcare-aep-ajo-readiness/
 
