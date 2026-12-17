@@ -36,3 +36,13 @@ npm test    # 14 deterministic engine tests
 Synthetic educational case-study. Sagility is named as employer context only (Jul 2023–May 2024). No client name, no confidential details, no PHI, no measured production metrics — impact numbers are an illustrative model on the established 300K+ profile scale. Not an Adobe official validator; verify against current Experience League documentation and your sandbox.
 
 Companion flagships: [AJO Journey Failure Simulator](https://github.com/prathistgowda/ajo-journey-failure-simulator) · [Identity Graph Breakpoint Simulator](https://github.com/prathistgowda/identity-graph-breakpoint-simulator) · [XDM Ingestion Contract Validator](https://github.com/prathistgowda/xdm-ingestion-contract-validator) · [Consent Propagation & Suppression Proof Engine](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine) · [Portfolio](https://prathistgowda.github.io/)
+
+
+## Expert decision brief
+
+- **Decision:** Ready, conditional, or not ready — healthcare composition fails together.
+- **Failure seam:** Web SDK, identityMap, consent, DULE, merge policy, suppression, and measurement each pass alone at 300K+ illustrative scale — and fail as one system.
+- **Proof to demand:** Minimum-necessary data only; HIPAA-aware handling with no PHI in synthetic proof; DULE + consent verified before activation; suppression and CJA proof reconciled before first send.
+- **Hold / rollback trigger:** Any PII leakage, missing DULE label, or entry-only suppression. Not ready — no journey sends on conditional consent.
+
+Synthetic, deterministic proof only — verify product behaviour against current Adobe Experience League documentation and sandbox evidence before applying to a live org.
