@@ -46,3 +46,9 @@ Companion flagships: [AJO Journey Failure Simulator](https://github.com/prathist
 - **Hold / rollback trigger:** Any PII leakage, missing DULE label, or entry-only suppression. Not ready — no journey sends on conditional consent.
 
 Synthetic, deterministic proof only — verify product behaviour against current Adobe Experience League documentation and sandbox evidence before applying to a live org.
+
+## Resume skill mapping
+
+AEP/AJO/CJA healthcare workflows, 300K+ profile unification, Web SDK streaming, Azure Blob activation, Customer AI + Offer Decisioning, HIPAA/DULE controls — the resume's Sagility work (Jul 2023–May 2024), modelled synthetically with no PHI or client detail.
+
+No client name or client data is published here; examples are synthetic and labelled.
